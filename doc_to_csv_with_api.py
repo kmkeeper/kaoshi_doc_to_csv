@@ -5,7 +5,6 @@ import json
 import platform
 import subprocess
 from docx import Document
-from docx.shared import Inches
 from config import API_KEY, API_URL, MODEL_NAME, SYSTEM_PROMPT
 
 # 尝试导入requests模块

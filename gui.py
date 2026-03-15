@@ -16,8 +16,6 @@ import base64
 import configparser
 from pathlib import Path
 from docx import Document
-from doc_to_csv import doc_to_csv
-import pandas as pd
 
 
 # 获取程序的实际目录（处理pyinstaller打包的情况）
